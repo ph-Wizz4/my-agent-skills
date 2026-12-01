@@ -6,7 +6,7 @@ A general user-level agent skills repository for Software Development, following
 
 ```
 my-agent-skills/
-├── setup.sh        # Setup script to link skills globally
+├── setup.sh        # Setup script to link skills globally (--company for company skills)
 ├── README.md
 ├── LICENSE
 ├── skills/
@@ -18,6 +18,9 @@ my-agent-skills/
 │   ├── create-test/    # Test implementation and verification from an agreed plan
 │   ├── debugging/      # Delegates to project-specific debug skill
 │   └── refactoring/    # Delegates to project-specific refactoring skill
+└── company/            # Company-specific skills, linked only on request
+    └── ibm-cathay/
+        └── estimation/ # Man-day effort estimation with the CCE Excel template
 ```
 
 ## Setup
@@ -57,6 +60,20 @@ Examples:
 | `create-test` | Implement an agreed test plan using project conventions and report verification results |
 | `debugging` | Debugging skill that checks for project-specific debugging configurations |
 | `refactoring` | Refactoring skill that checks for project-specific refactoring conventions |
+
+### Company-Specific Skills
+
+Skills tied to one company's templates, paths, or processes live in `company/<company>/<skill>/SKILL.md` and are not linked by default. Link one company's skills with:
+
+```bash
+./setup.sh --company ibm-cathay
+```
+
+This adds a symlink at `~/.config/opencode/skills/my-agent-skills-ibm-cathay` pointing to `company/ibm-cathay/`. Repeat `--company <name>` to link more than one.
+
+| Company | Skill | Description |
+|---------|-------|-------------|
+| `ibm-cathay` | `estimation` | Estimate delivery effort in man-days and fill the CCE Excel template after confirmation |
 
 ### Test Planning and Implementation
 
