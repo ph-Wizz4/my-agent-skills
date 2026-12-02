@@ -21,8 +21,10 @@ description: <short description>
 ---
 ```
 
+Company-specific skills live in `company/<company>/<skill>/SKILL.md` and use the same format.
+
 Requirements:
-- `name` must match the directory name under `skills/`
+- `name` must match the skill's directory name
 - `description` should be concise and actionable
 - Content should be specific, safe, and avoid ambiguous instructions
 
