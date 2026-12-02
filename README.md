@@ -17,7 +17,8 @@ my-agent-skills/
 │   ├── plan-test/      # Test scope, test levels, and data preparation planning
 │   ├── create-test/    # Test implementation and verification from an agreed plan
 │   ├── debugging/      # Delegates to project-specific debug skill
-│   └── refactoring/    # Delegates to project-specific refactoring skill
+│   ├── refactoring/    # Delegates to project-specific refactoring skill
+│   └── sdd-template/   # Detailed software design document template
 ```
 
 ## Setup
@@ -57,6 +58,7 @@ Examples:
 | `create-test` | Implement an agreed test plan using project conventions and report verification results |
 | `debugging` | Debugging skill that checks for project-specific debugging configurations |
 | `refactoring` | Refactoring skill that checks for project-specific refactoring conventions |
+| `sdd-template` | Write detailed software design documents using the 8-section structure |
 
 ### Test Planning and Implementation
 
