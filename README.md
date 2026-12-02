@@ -19,6 +19,7 @@ my-agent-skills/
 │   ├── debugging/      # Delegates to project-specific debug skill
 │   ├── refactoring/    # Delegates to project-specific refactoring skill
 │   └── docs-orch/      # Organize, review locally, and publish documentation
+│   └── sdd-template/   # Detailed software design document template
 ```
 
 ## Setup
@@ -59,6 +60,7 @@ Examples:
 | `debugging` | Debugging skill that checks for project-specific debugging configurations |
 | `refactoring` | Refactoring skill that checks for project-specific refactoring conventions |
 | `docs-orch` | Organize documents into a page tree, review locally as md and PDF, then publish after confirmation (not for writing design content; use `sdd-template`) |
+| `sdd-template` | Write detailed software design documents using the 8-section structure |
 
 ### Test Planning and Implementation
 
